@@ -1,0 +1,24 @@
+Wonder personal-use license
+Copyright (c) 2026 forestpoison
+
+You may download, install and run Wonder free of charge for your own
+personal, non-commercial use on computers you control. You may keep backup
+copies for that purpose. Please share the official download link with others.
+
+The author reserves all other rights in the original Wonder application,
+documentation and artwork. This license does not grant permission to sell,
+redistribute, sublicense or publish modified copies of those materials.
+Your rights under applicable law remain unaffected.
+
+Your music stays yours. This license grants the author no rights in your
+recordings or transcriptions. You are responsible for obtaining the rights
+needed for your input material and use of the results.
+
+Third-party software, fonts, model weights and other third-party materials
+are governed solely by their own terms. No restriction in this license
+limits your rights under those terms. See the licenses directory and
+the model notices in the accompanying guide. MuScriptor weights are
+licensed under CC BY-NC 4.0 and have additional upstream use conditions.
+
+Wonder is provided as is, without warranties to the extent allowed by law.
+Transcriptions are estimates. Keep independent backups of important work.
